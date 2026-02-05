@@ -1,4 +1,4 @@
----
+y---
 title: Searching in forks
 intro: 'By default, forks are not shown in search results. You can choose to include them in repository searches, and in code searches if they meet certain criteria.'
 redirect_from:
